@@ -37,6 +37,16 @@ You notice that the honey data has several interesting columns, including year a
 | CA    | 450000 | 83          | 37350000  | 12326000 | 0.62       | 23157000  | 1998 |
 | CO    | 27000  | 72          | 1944000   | 1594000  | 0.7        | 1361000   | 1998 |
 
+Here is what each column represents:
+- `state`: Two-letter U.S. state abbreviation
+- `numcol`: Number of honey-producing colonies
+- `yieldpercol`: Honey yield per colony (in pounds)
+- `totalprod`: Total honey produced in pounds (`numcol * yieldpercol`)
+- `stocks`: Honey stocks held by producers (in pounds)
+- `priceperlb`: Average price per pound (in USD)
+- `prodvalue`: Total value of production in USD (approximately `totalprod * priceperlb`)
+- `year`: Year of the record (1998–2012)
+
 
 Create a basic scatterplot to show the relationship between the price per pound of honey and its U.S. state of origin. Make the `y` axis tall enough to display all the states:
 
