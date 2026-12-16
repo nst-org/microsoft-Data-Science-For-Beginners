@@ -86,7 +86,7 @@ import numpy as np
 import matplotlib.pyplot as plt
 
 # Load a dataset
-df = pd.read_csv('data/sample.csv')
+df = pd.read_csv('data/honey.csv')
 
 # Explore the data
 df.head()
@@ -95,7 +95,7 @@ df.describe()
 
 # Create a visualization
 plt.figure(figsize=(10, 6))
-plt.plot(df['column_name'])
+plt.plot(df['totalprod'])
 plt.title('Sample Visualization')
 plt.xlabel('X-axis Label')
 plt.ylabel('Y-axis Label')
