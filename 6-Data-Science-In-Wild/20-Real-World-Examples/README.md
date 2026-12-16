@@ -35,6 +35,23 @@ Thanks to the democratization of AI, developers are now finding it easier to des
 
 The figure shows other domains and examples for applying data science techniques. Want to explore other applications? Check out the [Review & Self Study](?id=review-amp-self-study) section below.
 
+**Try it yourself with real-world taxi data:** From this lesson directory (`6-Data-Science-In-Wild/20-Real-World-Examples`), you can explore the repository's sample [NYC taxi dataset](../../data/taxi.csv) with `pandas` to compute average trip distance, fare, tip, and duration:
+
+```python
+import pandas as pd
+
+# Load the sample NYC taxi trip dataset from the repository
+df = pd.read_csv('../../data/taxi.csv')
+
+# Compute trip duration in minutes from pickup and dropoff timestamps
+pickup = pd.to_datetime(df['tpep_pickup_datetime'])
+dropoff = pd.to_datetime(df['tpep_dropoff_datetime'])
+df['duration_min'] = (dropoff - pickup).dt.total_seconds() / 60
+
+# Inspect average trip distance, fare, tip, and duration
+print(df[['trip_distance', 'fare_amount', 'tip_amount', 'duration_min']].mean().round(2))
+```
+
 ## Data Science + Research
 
 | ![ Sketchnote by [(@sketchthedocs)](https://sketchthedocs.dev) ](../../sketchnotes/20-DataScience-Research.png) |
