@@ -55,14 +55,14 @@ Let’s make this more tangible by looking at a couple of scenarios.
 ### Real-time social media sentiment analysis
 We’ll start with a scenario commonly studied by people who start with machine learning: social media sentiment analysis in real time. 
 
-Let's say you run a news media website and you want to leverage live data to understand what content your readers could be interested in. To know more about that, you can build a program that performs real-time sentiment analysis of data from Twitter publications, on topics that are relevant to your readers. 
+Let's say you run a news media website and you want to leverage live data to understand what content your readers could be interested in. To know more about that, you can build a program that performs real-time sentiment analysis of posts on X (formerly Twitter), on topics that are relevant to your readers.
 
-The key indicators you will look at is the volume of tweets on specific topics (hashtags) and sentiment, which is established using analytics tools that perform sentiment analysis around the specified topics. 
+The key indicators you will look at is the volume of posts on specific topics (hashtags) and sentiment, which is established using analytics tools that perform sentiment analysis around the specified topics.
 
 The steps necessary to create this project are as follows: 
 
-* Create an event hub for streaming input, which will collect data from Twitter 
-* Configure and start a Twitter client application, which will call the Twitter Streaming APIs 
+* Create an event hub for streaming input, which will collect data from X
+* Configure and start an X client application, which will call the Twitter Streaming APIs referenced in the linked tutorial
 * Create a Stream Analytics job 
 * Specify the job input and query 
 * Create an output sink and specify the job output 
