@@ -89,7 +89,7 @@ Get started with the following resources:
 **Quick Start:**
 1. Check the [Installation Guide](INSTALLATION.md) to set up your environment
 2. Review the [Usage Guide](USAGE.md) to learn how to work with the curriculum
-3. Start with Lesson 1 and work through sequentially
+3. Start with [Lesson 1: Defining Data Science](1-Introduction/01-defining-data-science/README.md) and work through sequentially
 4. Join our [Discord community](https://aka.ms/ds4beginners/discord) for support
 
 ## 👩‍🏫 For Teachers
