@@ -83,7 +83,7 @@ total_items.plot()
 
 With time series, we can also **resample** the series with different time intervals. For example, suppose we want to compute mean sales volume monthly. We can use the following code:
 ```python
-monthly = total_items.resample("1M").mean()
+monthly = total_items.resample("1ME").mean()
 ax = monthly.plot(kind='bar')
 ```
 ![Monthly Time Series Averages](images/timeseries-3.png)
