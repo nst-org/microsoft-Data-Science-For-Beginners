@@ -21,7 +21,7 @@ Use a scatterplot to show how the price of honey has evolved, year over year, pe
 Let's start by importing the data and Seaborn:
 
 ```r
-honey=read.csv('../../data/honey.csv')
+honey=read.csv('../../../data/honey.csv')
 head(honey)
 ```
 You notice that the honey data has several interesting columns, including year and price per pound. Let's explore this data, grouped by U.S. state:
